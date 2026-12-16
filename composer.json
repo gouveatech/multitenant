@@ -1,0 +1,65 @@
+{
+    "name": "gouveatech/multitenant",
+    "description": "A framework-agnostic PHP library for tenant resolution, context management and isolation in multi-tenant SaaS applications, with explicit tenant boundaries and zero runtime package dependencies.",
+    "type": "library",
+    "license": "MIT",
+    "keywords": [
+        "multitenancy",
+        "tenant",
+        "isolation",
+        "saas",
+        "php",
+        "framework-agnostic",
+        "composer"
+    ],
+    "homepage": "https://github.com/gouveatech/multitenant",
+    "authors": [
+        {
+            "name": "Angelo Gouvêa",
+            "homepage": "https://github.com/gouveatech"
+        }
+    ],
+    "support": {
+        "issues": "https://github.com/gouveatech/multitenant/issues",
+        "source": "https://github.com/gouveatech/multitenant",
+        "security": "https://github.com/gouveatech/multitenant/security/policy"
+    },
+    "require": {
+        "php": "^8.1"
+    },
+    "require-dev": {
+        "phpstan/phpstan": "^2.1",
+        "phpunit/phpunit": "^10.5"
+    },
+    "autoload": {
+        "psr-4": {
+            "GouveaTech\\Multitenant\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "GouveaTech\\Multitenant\\Tests\\": "tests/"
+        }
+    },
+    "scripts": {
+        "test": "phpunit --configuration phpunit.xml.dist",
+        "analyse": "phpstan analyse --no-progress --memory-limit=1G",
+        "lint": "php tests/lint.php",
+        "validate-metadata": "composer validate --strict",
+        "check": [
+            "@validate-metadata",
+            "@lint",
+            "@test",
+            "@analyse"
+        ]
+    },
+    "config": {
+        "platform": {
+            "php": "8.1.0"
+        },
+        "sort-packages": true,
+        "allow-plugins": {}
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
