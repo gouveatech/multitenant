@@ -4,6 +4,14 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [0.2.1] — 2026-12-28
+
+### Fixed
+
+- Distributed examples now locate Composer's consumer autoloader when Multitenant is installed as a dependency.
+- Added a regression test that executes all examples in an installed-package layout.
+- The source-available license terms introduced in `v0.2.0` remain unchanged; public runtime APIs and dependencies did not change.
+
 ## 0.2.0 — 2026-12-28
 
 ### Changed

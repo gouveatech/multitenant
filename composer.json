@@ -43,6 +43,7 @@
     },
     "scripts": {
         "test": "phpunit --configuration phpunit.xml.dist",
+        "test:installed-examples": "phpunit --configuration phpunit.xml.dist tests/Integration/InstalledExamplesTest.php",
         "analyse": "phpstan analyse --no-progress --memory-limit=1G",
         "lint": "php tests/lint.php",
         "validate-metadata": "composer validate --strict",
@@ -50,6 +51,7 @@
             "@validate-metadata",
             "@lint",
             "@test",
+            "@test:installed-examples",
             "@analyse"
         ]
     },

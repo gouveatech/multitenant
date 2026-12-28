@@ -14,7 +14,11 @@ use GouveaTech\Multitenant\TenantScope;
 use GouveaTech\Multitenant\TenantIdInputMode;
 use GouveaTech\Multitenant\UrlSegmentTenantResolver;
 
-require dirname(__DIR__) . '/vendor/autoload.php';
+$autoload = dirname(__DIR__) . '/vendor/autoload.php';
+if (!is_file($autoload)) {
+    $autoload = dirname(__DIR__, 3) . '/autoload.php';
+}
+require $autoload;
 
 /** Synthetic handles stand in for application-owned database connections. */
 final class ExampleConnectionHandle

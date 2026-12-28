@@ -15,7 +15,11 @@ use GouveaTech\Multitenant\TenantScope;
 use GouveaTech\Multitenant\TenantSqlScope;
 use GouveaTech\Multitenant\UrlSegmentTenantResolver;
 
-require dirname(__DIR__) . '/vendor/autoload.php';
+$autoload = dirname(__DIR__) . '/vendor/autoload.php';
+if (!is_file($autoload)) {
+    $autoload = dirname(__DIR__, 3) . '/autoload.php';
+}
+require $autoload;
 
 $companyId = TenantId::fromInteger(7821);
 $otherCompanyId = TenantId::fromInteger(7822);
