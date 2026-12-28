@@ -2,6 +2,8 @@
 
 A framework-agnostic PHP library for tenant resolution, context management and isolation in multi-tenant SaaS applications, with explicit tenant boundaries and zero runtime package dependencies.
 
+Version 0.2.0 is the source-available release. The published `v0.1.0` release remains under its original MIT terms.
+
 - PHP 8.1–8.5, Composer 2 and PSR-4
 - Immutable, typed tenant IDs and tenant identity
 - Explicit-ID, domain, subdomain, URL-segment and allowlisted-header resolution
@@ -13,7 +15,7 @@ A framework-agnostic PHP library for tenant resolution, context management and i
 ## Installation
 
 ```sh
-composer require gouveatech/multitenant
+composer require gouveatech/multitenant:^0.2
 ```
 
 ## Resolve a tenant and scope work
@@ -108,4 +110,13 @@ composer check
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+Starting with `v0.2.0`, this package is source-available under the MIT License,
+Commons Clause 1.0 and GouveaTech Commercial Integration and Attribution
+Addendum 1.0. The terms permit free use, modification and integration in
+commercial software and SaaS, while restricting sale of the library itself or
+a substantially equivalent derivative. Retain the included copyright,
+license and attribution notices. This combined license is not approved by the
+Open Source Initiative.
+
+The published `v0.1.0` release remains under its original MIT terms. See
+[LICENSE](LICENSE) for the complete terms for this version.

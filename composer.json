@@ -2,7 +2,7 @@
     "name": "gouveatech/multitenant",
     "description": "A framework-agnostic PHP library for tenant resolution, context management and isolation in multi-tenant SaaS applications, with explicit tenant boundaries and zero runtime package dependencies.",
     "type": "library",
-    "license": "MIT",
+    "license": "(MIT AND LicenseRef-GouveaTech-Source-Available-1.0)",
     "keywords": [
         "multitenancy",
         "tenant",
