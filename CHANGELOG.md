@@ -4,6 +4,11 @@ All notable changes to this project are documented here.
 
 ## [Unreleased]
 
+## [0.2.2] - 2026-12-28
+
+- `LICENSE` now names this release among the versions it applies to. The license terms are unchanged.
+- PHP code, APIs and behavior are unchanged.
+
 ## [0.2.1] — 2026-12-28
 
 ### Fixed
